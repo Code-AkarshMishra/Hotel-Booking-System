@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #94bfcf;
+}
+
+.container {
+    background: rgb(49, 80, 63);
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: rgb(255, 0, 221);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: wheat;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 3px solid rgb(4, 0, 255);
+    border-radius: 1000px; /* As per PDF */
+    box-sizing: border-box;
+}
+
+button {
+    color: white;
+    border: none;
+    background-color: #17d31d;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #632405;
+}
+
+#confirmation {
+    color: whitesmoke;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+    input, select, button {
+        padding: 8px;
+        margin-bottom: 10px;
+    }
+}

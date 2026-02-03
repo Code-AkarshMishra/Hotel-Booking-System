@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking System</title>
+    <link rel="stylesheet" href="majorproject.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hotel Booking System</h1>
+        <form id="bookingForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="aadhaar">Aadhaar No:</label>
+            <input type="text" id="aadhaar" name="aadhaar" required>
+
+            <label for="mobile">Mobile No:</label>
+            <input type="text" id="mobile" name="mobile" required>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" required>
+
+            <label for="hotel">Hotel:</label>
+            <select id="hotel" name="hotel">
+                <option value="Hotel Taj">Hotel Taj</option>
+                <option value="Hotel Shyam">Hotel Shyam</option>
+                <option value="Hotel Royal Inn">Hotel Royal Inn</option>
+                <option value="Hotel Adeland">Hotel Adeland</option>
+                <option value="Hotel RajMahal">Hotel RajMahal</option>
+            </select>
+
+            <label for="roomSize">Room Size:</label>
+            <select id="roomSize" name="roomSize">
+                <option value="single">Single</option>
+                <option value="double">Double</option>
+                <option value="suite">Suite</option>
+            </select>
+
+            <label for="ac">AC/Non-AC:</label>
+            <select id="ac" name="ac">
+                <option value="ac">AC</option>
+                <option value="nonac">Non-AC</option>
+            </select>
+
+            <label for="washroom">Washroom:</label>
+            <select id="washroom" name="washroom">
+                <option value="western">Western</option>
+                <option value="indian">Indian</option>
+            </select>
+
+            <label for="tv">TV:</label>
+            <select id="tv" name="tv">
+                <option value="tv">With TV</option>
+                <option value="notv">Without TV</option>
+            </select>
+
+            <label for="food">Include Food Charges:</label>
+            <select id="food" name="food">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+
+            <label for="checkin">Check-in Time:</label>
+            <input type="datetime-local" id="checkin" name="checkin" required>
+
+            <label for="checkout">Check-out Time:</label>
+            <input type="datetime-local" id="checkout" name="checkout" required>
+
+            <button type="submit">Make payment and book now</button>
+            <p>After making payment you will receive payment breakout and confirmation</p>
+        </form>
+
+        <div id="confirmation" style="display:none;">
+            <h2>Booking Confirmed!</h2>
+            <p>Thank you for your booking!</p>
+            <p>Total Amount: <span id="totalAmount"></span></p>
+            <p>Breakdown:</p>
+            <ul>
+                <li>Room Charges: <span id="roomCharges"></span></li>
+                <li>AC Charges: <span id="acCharges"></span></li>
+                <li>TV Charges: <span id="tvCharges"></span></li>
+                <li>Food Charges: <span id="foodCharges"></span></li>
+                <li>GST: <span id="gst"></span></li>
+                <li>Room Service Charges: <span id="roomService"></span></li>
+            </ul>
+        </div>
+    </div>
+    <script src="majorproject.js"></script>
+</body>
+</html>
